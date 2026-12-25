@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pantanal"
+version = "0.1.0"
+description = "Antares' propulsion library"
+readme = "README.md"
+authors = [
+    { name = "Kayanoki", email = "a188618@dac.unicamp.br" }
+]
+dependencies = [
+    "numpy",
+    "scipy",
+    "matplotlib",
+    "pandas"
+]

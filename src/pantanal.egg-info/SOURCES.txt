@@ -1,0 +1,7 @@
+pyproject.toml
+src/__init__.py
+src/pantanal.egg-info/PKG-INFO
+src/pantanal.egg-info/SOURCES.txt
+src/pantanal.egg-info/dependency_links.txt
+src/pantanal.egg-info/requires.txt
+src/pantanal.egg-info/top_level.txt
